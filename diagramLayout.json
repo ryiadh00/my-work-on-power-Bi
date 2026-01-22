@@ -1,0 +1,74 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 52,
+            "y": 475.25
+          },
+          "nodeIndex": "DimDate",
+          "nodeLineageTag": "41eb1e58-16c9-4721-97a4-d207af9f4b2d",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 689,
+            "y": 487.25
+          },
+          "nodeIndex": "FactSale",
+          "nodeLineageTag": "71b1e263-cbaa-4cbe-9794-2f98131bf565",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 709,
+            "y": 21.75
+          },
+          "nodeIndex": "DimEmployee",
+          "nodeLineageTag": "8d6b763c-5451-4735-ad12-ed15ff3ee83b",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 1256,
+            "y": 451
+          },
+          "nodeIndex": "DimCustomer",
+          "nodeLineageTag": "da709d33-4f33-4f3d-a63c-11b0dcad017b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
